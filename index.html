@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Paws - Pet Adoption</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <body>
+
+    <header>
+        <h1>Happy Paws 🐾</h1>
+        <p>Find your new best friend today!</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#pets">Available Pets</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Give a Pet a Loving Home ❤️</h2>
+        <p>Adopt a pet and make a lifelong friend.</p>
+        <button>Meet Our Pets</button>
+    </section>
+
+    <section id="about">
+        <h2>About Pet Adoption</h2>
+        <p>
+            Every pet deserves a loving home.
+            Adopt a pet today and change a life forever.
+        </p>
+    </section>
+<section id="pets">
+    <h2>Our Available Pets 🐾</h2>
+    <div class="search-container">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search pets by name..."
+    >
+
+    <select id="filterSelect">
+        <option value="all">All Pets</option>
+        <option value="dog">Dogs</option>
+        <option value="cat">Cats</option>
+    </select>
+
+</div>
+
+    <div class="pet-container">
+
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=400" alt="Golden dog">
+            <h3>Buddy</h3>
+            <p>Breed: Golden Retriever</p>
+            <p>Age: 2 Years</p>
+            <p>Friendly and playful</p>
+            <button onclick="adoptPet('Buddy')">Adopt Me</button>
+        </div>
+
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400" alt="Cute cat">
+            <h3>Luna</h3>
+            <p>Breed: Persian Cat</p>
+            <p>Age: 1 Year</p>
+            <p>Calm and affectionate</p>
+            <button onclick="adoptPet('Luna')">Adopt Me</button>
+        </div>
+
+        <div class="pet-card">
+            <img src="images/download (8).jpg" alt="Cute puppy">
+            <h3>Max</h3>
+            <p>Breed: Labrador</p>
+            <p>Age: 8 Months</p>
+            <p>Energetic and lovable</p>
+            <button onclick="adoptPet('Max')">Adopt Me</button>
+        </div>
+
+    </div>
+</section>
+
+</body><section id="contact">
+    <h2>Adoption Application Form ❤️</h2>
+
+    <form id="adoptionForm">
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+        <label for="pet">Choose a Pet:</label>
+        <select id="pet" required>
+            <option value="">Select a pet</option>
+            <option value="Buddy">Buddy</option>
+            <option value="Luna">Luna</option>
+            <option value="Max">Max</option>
+        </select>
+
+        <label for="message">Why do you want to adopt?</label>
+        <textarea id="message" placeholder="Write a few words..." required></textarea>
+
+        <button type="submit">Submit Application</button>
+
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
